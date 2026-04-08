@@ -4,7 +4,8 @@ import json
 from datetime import datetime
 import pytz
 
-TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE"
+import os 
+TOKEN = os.getenv("TOKEN")
 REPORT_CHANNEL = "daily-uploads"
 TRACK_CHANNELS = ["women", "desi-randi", "desi-nsfw"]
 
